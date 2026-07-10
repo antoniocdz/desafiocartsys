@@ -1,0 +1,40 @@
+inherited frmrelatorio1: Tfrmrelatorio1
+  Caption = 'frmrelatorio1'
+  StyleElements = [seFont, seClient, seBorder]
+  TextHeight = 15
+  inherited ppReportRelatorio: TppReport
+    DataPipelineName = 'ppDBPipelineBD'
+    inherited ppDetailBand1: TppDetailBand
+      inherited pdbtxtNUMVENDA: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtCODIGOCLI: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtNOMECLI: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtCPFCLI: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtDATAVENDA: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtDATAEMISSAO: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtDATAVENCIMENTO: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtTOTALVENDA: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtVALORRECEBIDO: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtSTATUS: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+    end
+  end
+end

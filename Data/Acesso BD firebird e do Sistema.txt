@@ -1,0 +1,8 @@
+
+Acesso Banco de Dados
+login: SYSDBA
+senha: adm123
+
+Acesso ao Sistema:
+Login: adm
+Senha: adm123

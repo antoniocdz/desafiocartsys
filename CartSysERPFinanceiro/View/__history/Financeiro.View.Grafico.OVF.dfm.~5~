@@ -1,0 +1,15 @@
+inherited frmgraficoovf: Tfrmgraficoovf
+  Caption = 'Ordens de vendas finalizadas'
+  StyleElements = [seFont, seClient, seBorder]
+  OnCreate = FormCreate
+  TextHeight = 15
+  inherited dbchatovf: TDBChart
+    object Series1: TBarSeries
+      Marks.OnTop = True
+      XValues.Name = 'X'
+      XValues.Order = loAscending
+      YValues.Name = 'Bar'
+      YValues.Order = loNone
+    end
+  end
+end

@@ -1,0 +1,26 @@
+unit FGrafico;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Data.DB, VCLTee.TeEngine, Vcl.ExtCtrls,
+  VCLTee.TeeProcs, VCLTee.Chart, VCLTee.DBChart;
+
+type
+  Tfrmgrafico = class(TForm)
+    DBChart1: TDBChart;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  frmgrafico: Tfrmgrafico;
+
+implementation
+
+{$R *.dfm}
+
+end.

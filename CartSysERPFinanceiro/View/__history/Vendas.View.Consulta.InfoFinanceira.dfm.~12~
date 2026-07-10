@@ -1,0 +1,24 @@
+inherited frmconsultainfofinanceira: Tfrmconsultainfofinanceira
+  Caption = 'Informa'#231#245'es Financeiras'
+  StyleElements = [seFont, seClient, seBorder]
+  TextHeight = 15
+  inherited Panel1: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+    inherited lbdtemissaoi: TLabel
+      StyleElements = [seFont, seClient, seBorder]
+    end
+    inherited lbdtemissaof: TLabel
+      StyleElements = [seFont, seClient, seBorder]
+    end
+    inherited btnpesquisar: TBitBtn
+      OnClick = btnpesquisarClick
+    end
+  end
+  inherited Panel2: TPanel
+    StyleElements = [seFont, seClient, seBorder]
+  end
+  inherited fdqryGeneric: TFDQuery
+    SQL.Strings = (
+      '')
+  end
+end

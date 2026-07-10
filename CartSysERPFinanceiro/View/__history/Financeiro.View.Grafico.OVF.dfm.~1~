@@ -1,0 +1,9 @@
+inherited frmgrafico1: Tfrmgrafico1
+  Caption = 'frmgrafico1'
+  StyleElements = [seFont, seClient, seBorder]
+  TextHeight = 15
+  inherited DBChart1: TDBChart
+    Title.Text.Strings = (
+      'TDBChart')
+  end
+end

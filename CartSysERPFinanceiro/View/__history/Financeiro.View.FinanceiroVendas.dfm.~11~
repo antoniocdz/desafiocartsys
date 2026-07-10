@@ -1,0 +1,66 @@
+inherited frmrelatoriofinanceirovendas: Tfrmrelatoriofinanceirovendas
+  Caption = 'Financeiro Vendas'
+  Position = poScreenCenter
+  StyleElements = [seFont, seClient, seBorder]
+  OnCreate = FormCreate
+  TextHeight = 15
+  inherited fdqryGeneric: TFDQuery
+    SQL.Strings = (
+      'SELECT V.NUMVENDA, '
+      'V.DATAVENDA, '
+      'C.NOMECLI, '
+      'V.TOTALVENDA, '
+      'CR.DATAEMISSAO, '
+      'CR.DATAVENCIMENTO, '
+      'CR.VALORORIGINAL, '
+      'CR.VALORRECEBIDO, '
+      'CR.SALDO, '
+      'CR.STATUS '
+      'FROM VENDAS V '
+      'INNER JOIN CLIENTES C ON C.CODIGOCLI = V.CODIGOCLI '
+      'LEFT JOIN FIN_CONTAS_RECEBER CR ON CR.NUMVENDA = V.NUMVENDA '
+      'WHERE CR.STATUS = '#39'Quitado'#39)
+  end
+  inherited ppReportRelatorio: TppReport
+    DataPipelineName = 'ppDBPipelineBD'
+    inherited ppHeaderBand1: TppHeaderBand
+      inherited ppLabel1: TppLabel
+        Caption = 'Financeiro de Vendas'
+        mmLeft = 99219
+        mmWidth = 93133
+      end
+    end
+    inherited ppDetailBand1: TppDetailBand
+      inherited pdbtxtNUMVENDA: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtNOMECLI: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtDATAVENDA: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtDATAEMISSAO: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtDATAVENCIMENTO: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtTOTALVENDA: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtVALORRECEBIDO: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited pdbtxtSTATUS: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited ppDBText1: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+      inherited ppDBText2: TppDBText
+        DataPipelineName = 'ppDBPipelineBD'
+      end
+    end
+  end
+end

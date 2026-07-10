@@ -1,0 +1,9 @@
+inherited frmgraficoovf: Tfrmgraficoovf
+  Caption = 'Ordens de vendas finalizadas'
+  StyleElements = [seFont, seClient, seBorder]
+  TextHeight = 15
+  inherited dbchatovf: TDBChart
+    Title.Text.Strings = (
+      'TDBChart')
+  end
+end
